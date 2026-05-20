@@ -12,10 +12,8 @@ function App() {
 
         {/* Navigation */}
         <nav className="navbar">
-          <a href="/" className="logo">
-            <div className="logo-cube"></div>
-            <span>CEER</span>
-          </a>
+          {/* Empty left side of navbar to satisfy 'remove CEER text from header' */}
+          <div className="empty-logo"></div>
 
           <div className="nav-links">
             <a href="#programs">Programs</a>
@@ -112,6 +110,18 @@ function App() {
         {/* Decorative elements */}
         <div className="decoration star"></div>
         <div className="decoration squiggle"></div>
+
+        {/* Enlarged Bottom-Left Custom Built Logo */}
+        <div className="bottom-left-logo">
+          <div className="logo-text-stack">
+            <span className="line-cf">CENTRE FOR</span>
+            <span className="line-eng">ENGINEERING</span>
+            <span className="line-er">EDUCATION RESEARCH</span>
+          </div>
+          <div className="logo-circle-ceer">
+            CEER
+          </div>
+        </div>
 
       </div>
     </div>
