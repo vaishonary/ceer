@@ -1,10 +1,96 @@
-body {
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+html, body, #root {
   margin: 0;
   padding: 0;
-  background-color: #FFFFFF;
+  width: 100%;
+  height: 100%;
+  background-color: #FAFAFA;
+  overflow: hidden;
+  font-family: 'Outfit', sans-serif;
 }
 
 .blank-page {
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Circles Pushed DEEP into the corners */
+.bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.top-left {
+  top: -250px;
+  left: -250px;
+  width: 700px;
+  height: 700px;
+  border: 1px solid rgba(0, 159, 227, 0.2); 
+  background-color: rgba(0, 159, 227, 0.02);
+}
+
+.bottom-right {
+  bottom: -350px;
+  right: -350px;
+  width: 900px;
+  height: 900px;
+  border: 1px solid rgba(10, 28, 90, 0.1); 
+  background-color: rgba(10, 28, 90, 0.02);
+}
+
+/* Custom Built Logo at Bottom Left */
+.bottom-left-logo {
+  position: absolute;
+  bottom: 4rem;
+  left: 4rem;
+  display: inline-block;
+  z-index: 20;
+}
+
+.logo-text-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #001253; /* Deep navy */
+  font-family: 'Impact', sans-serif;
+  line-height: 0.85;
+  z-index: 2;
+  position: relative;
+}
+
+.logo-text-stack span {
+  white-space: nowrap;
+}
+
+.line-cf, .line-eng, .line-er {
+  font-size: 3.5rem; /* Massive text */
+  letter-spacing: 0;
+}
+
+.line-er {
+  transform: scaleX(0.85);
+  transform-origin: left;
+}
+
+.logo-circle-ceer {
+  position: absolute;
+  top: -80px;
+  right: -120px;
+  background-color: #009FE3;
+  color: white;
+  border-radius: 50%;
+  width: 220px;
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 800;
+  font-family: 'Arial', sans-serif;
+  font-size: 5rem;
+  letter-spacing: -0.02em;
+  z-index: 1; /* Sits behind the navy text */
 }
