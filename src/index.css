@@ -109,21 +109,77 @@ body,
   /* Strictly behind the navy text */
 }
 
-/* Make the logo fully responsive by scaling it geometrically on smaller screens */
+/* Comprehensive Responsive Layout for all Breakpoints */
+@media (max-width: 1200px) {
+  .bottom-left-logo {
+    transform: scale(0.85);
+    transform-origin: bottom left;
+    bottom: 3rem;
+    left: 3rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .bottom-left-logo {
+    transform: scale(0.7);
+    transform-origin: bottom left;
+    bottom: 2.5rem;
+    left: 2.5rem;
+  }
+  
+  /* Scale down massive background circles for smaller displays */
+  .top-left {
+    width: 500px;
+    height: 500px;
+    top: -200px;
+    left: -200px;
+  }
+  .bottom-right {
+    width: 600px;
+    height: 600px;
+    bottom: -250px;
+    right: -250px;
+  }
+}
+
 @media (max-width: 768px) {
   .bottom-left-logo {
-    transform: scale(0.6);
+    transform: scale(0.55);
     transform-origin: bottom left;
     bottom: 2rem;
     left: 2rem;
+  }
+  .top-left {
+    width: 400px;
+    height: 400px;
+    top: -150px;
+    left: -150px;
+  }
+  .bottom-right {
+    width: 500px;
+    height: 500px;
+    bottom: -200px;
+    right: -200px;
   }
 }
 
 @media (max-width: 480px) {
   .bottom-left-logo {
-    transform: scale(0.45);
+    transform: scale(0.4);
     transform-origin: bottom left;
     bottom: 1.5rem;
-    left: 1.5rem;
+    left: 1rem;
+  }
+  .top-left {
+    width: 250px;
+    height: 250px;
+    top: -80px;
+    left: -80px;
+  }
+  .bottom-right {
+    width: 350px;
+    height: 350px;
+    bottom: -150px;
+    right: -150px;
   }
 }
