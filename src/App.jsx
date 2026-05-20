@@ -1,45 +1,119 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Rocket, Database, Globe, Code } from 'lucide-react';
 
 function App() {
   return (
-    <div className="app-container">
-      <motion.div 
-        className="glass-card"
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-      >
+    <div className="app-wrapper">
+      <div className="hero-card">
+
+        {/* Massive Animated Background Blobs */}
+        <div className="bg-massive-blob bg-blob-1"></div>
+        <div className="bg-massive-blob bg-blob-2"></div>
+
+        {/* Navigation */}
+        <nav className="navbar">
+          <a href="/" className="logo">
+            <div className="logo-cube"></div>
+            <span>CEER</span>
+          </a>
+
+          <div className="nav-links">
+            <a href="#programs">Programs</a>
+            <a href="#epics">EPICS</a>
+            <a href="#courses">Courses</a>
+            <a href="#collaborations">Collaborations</a>
+          </div>
+
+          <button className="menu-btn">
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+
+        {/* Floating Background Cubes */}
         <motion.div
-          initial={{ scale: 0 }}
-          animate={{ scale: 1 }}
-          transition={{ delay: 0.3, type: "spring", stiffness: 200 }}
-        >
-          <Rocket size={48} color="#818cf8" style={{ marginBottom: '1.5rem', margin: '0 auto' }} />
-        </motion.div>
-        
-        <h1 className="header-title">Ready for Launch</h1>
-        <p className="header-subtitle">
-          Your modern web application is initialized. Built with React, Vite, Framer Motion, and pre-configured for Firebase and Vercel.
-        </p>
+          className="floating-cube cube-1"
+          animate={{ y: [0, -20, 0], rotate: [25, 35, 25] }}
+          transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+        />
+        <motion.div
+          className="floating-cube cube-2"
+          animate={{ y: [0, 15, 0], rotate: [-15, -5, -15] }}
+          transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+        />
+        <motion.div
+          className="floating-cube cube-3"
+          animate={{ y: [0, -10, 0], rotate: [45, 60, 45] }}
+          transition={{ duration: 7, repeat: Infinity, ease: "easeInOut", delay: 2 }}
+        />
 
-        <button className="action-btn">
-          <Code size={20} />
-          Start Building
-        </button>
+        {/* Center Content */}
+        <div className="hero-content">
+          <motion.span
+            className="subtitle"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+          >
+            Welcome to CEER Platform
+          </motion.span>
 
-        <div className="features-grid">
-          <div className="feature-item">
-            <Database className="feature-icon" size={20} />
-            <span>Firebase Ready</span>
-          </div>
-          <div className="feature-item">
-            <Globe className="feature-icon" size={20} />
-            <span>Vercel Deployable</span>
-          </div>
+          <motion.h1
+            className="title"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+          >
+            Empowering<br />Dynamic Needs
+          </motion.h1>
+
+          <motion.button
+            className="primary-btn"
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5, delay: 0.4, type: "spring" }}
+          >
+            Explore Programs
+          </motion.button>
         </div>
-      </motion.div>
+
+        {/* Left Organic Blob */}
+        <motion.div
+          className="image-blob-container blob-left"
+          initial={{ opacity: 0, x: -50 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+        >
+          <div className="inner-purple-blob inner-1"></div>
+          <div className="blob-bg shape-1">
+            <div className="placeholder-image">
+              <div className="icon-dot"></div>
+              <div className="icon-wave"></div>
+            </div>
+          </div>
+        </motion.div>
+
+        {/* Right Organic Blob */}
+        <motion.div
+          className="image-blob-container blob-right"
+          initial={{ opacity: 0, x: 50 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, delay: 0.5 }}
+        >
+          <div className="inner-purple-blob inner-2"></div>
+          <div className="blob-bg shape-2">
+            <div className="placeholder-image">
+              <div className="icon-dot"></div>
+              <div className="icon-wave"></div>
+            </div>
+          </div>
+        </motion.div>
+
+        {/* Decorative elements */}
+        <div className="decoration star"></div>
+        <div className="decoration squiggle"></div>
+
+      </div>
     </div>
   );
 }
