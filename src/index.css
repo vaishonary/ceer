@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap');
 
 html,
 body,
@@ -33,12 +33,12 @@ body,
 }
 
 .welcome-text {
-  font-family: 'Dancing Script', cursive;
-  font-size: clamp(6rem, 12vw, 12rem);
+  font-family: 'Caveat', cursive;
+  font-size: clamp(5rem, 15vw, 15rem);
   color: #0A1C5A;
   margin: 0;
-  text-shadow: 0 10px 30px rgba(0, 159, 227, 0.15);
-  transform: rotate(-3deg); /* Playful cursive tilt */
+  text-shadow: 0 10px 40px rgba(0, 159, 227, 0.15);
+  transform: rotate(-3deg);
 }
 
 /* Decorative Background Shapes */
@@ -209,6 +209,11 @@ body,
     bottom: -250px;
     right: -250px;
   }
+  
+  /* Scale down floating shapes */
+  .floating-square { width: 60px; height: 60px; right: 10%; }
+  .dots-pattern { width: 100px; height: 100px; }
+  .glowing-orb { width: 300px; height: 300px; }
 }
 
 @media (max-width: 768px) {
@@ -230,6 +235,11 @@ body,
     bottom: -200px;
     right: -200px;
   }
+  
+  /* Scale down floating shapes */
+  .floating-square { width: 50px; height: 50px; top: 15%; right: 5%; }
+  .dots-pattern { width: 80px; height: 80px; left: 10%; }
+  .glowing-orb { width: 200px; height: 200px; right: -50px; bottom: 10%; }
 }
 
 @media (max-width: 480px) {
@@ -251,4 +261,9 @@ body,
     bottom: -150px;
     right: -150px;
   }
+  
+  /* Adjust shapes for mobile */
+  .floating-square { width: 40px; height: 40px; }
+  .dots-pattern { display: none; } /* Hide on very small screens to avoid clutter */
+  .glowing-orb { width: 150px; height: 150px; right: -20px; }
 }
