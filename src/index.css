@@ -1,6 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&display=swap');
 
-html, body, #root {
+html,
+body,
+#root {
   margin: 0;
   padding: 0;
   width: 100%;
@@ -29,7 +32,7 @@ html, body, #root {
   left: -250px;
   width: 700px;
   height: 700px;
-  border: 1px solid rgba(0, 159, 227, 0.2); 
+  border: 1px solid rgba(0, 159, 227, 0.2);
   background-color: rgba(0, 159, 227, 0.02);
 }
 
@@ -38,7 +41,7 @@ html, body, #root {
   right: -350px;
   width: 900px;
   height: 900px;
-  border: 1px solid rgba(10, 28, 90, 0.1); 
+  border: 1px solid rgba(10, 28, 90, 0.1);
   background-color: rgba(10, 28, 90, 0.02);
 }
 
@@ -55,9 +58,10 @@ html, body, #root {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  color: #001253; /* Deep navy */
+  color: #001253;
+  /* Deep navy */
   font-family: 'Impact', sans-serif;
-  line-height: 0.85;
+  line-height: 0.82;
   z-index: 2;
   position: relative;
 }
@@ -66,8 +70,11 @@ html, body, #root {
   white-space: nowrap;
 }
 
-.line-cf, .line-eng, .line-er {
-  font-size: 3.5rem; /* Massive text */
+.line-cf,
+.line-eng,
+.line-er {
+  font-size: 3.5rem;
+  /* Massive text */
   letter-spacing: 0;
 }
 
@@ -78,19 +85,45 @@ html, body, #root {
 
 .logo-circle-ceer {
   position: absolute;
-  top: -80px;
-  right: -120px;
+  bottom: 3.2rem;
+  /* Rests perfectly on the top edge of EDUCATION RESEARCH */
+  left: 16.5rem;
+  /* Starts exactly around 'FOR' */
   background-color: #009FE3;
   color: white;
   border-radius: 50%;
-  width: 220px;
-  height: 220px;
+  width: 11.25rem;
+  /* Scaled up significantly (180px equivalent) */
+  height: 11.25rem;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-weight: 800;
-  font-family: 'Arial', sans-serif;
-  font-size: 5rem;
-  letter-spacing: -0.02em;
-  z-index: 1; /* Sits behind the navy text */
+  font-weight: 700;
+  font-family: 'Nunito', sans-serif;
+  font-size: 3.5rem;
+  line-height: 1;
+  /* Ensures perfect optical vertical centering */
+  /* Proportionally sized for the larger circle */
+  letter-spacing: 0;
+  z-index: 1;
+  /* Strictly behind the navy text */
+}
+
+/* Make the logo fully responsive by scaling it geometrically on smaller screens */
+@media (max-width: 768px) {
+  .bottom-left-logo {
+    transform: scale(0.6);
+    transform-origin: bottom left;
+    bottom: 2rem;
+    left: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .bottom-left-logo {
+    transform: scale(0.45);
+    transform-origin: bottom left;
+    bottom: 1.5rem;
+    left: 1.5rem;
+  }
 }
