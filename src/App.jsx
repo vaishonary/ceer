@@ -12,9 +12,9 @@ function App() {
         <header className="split-nav">
           <div className="nav-brand">
             <div className="logo-pill">
-              <img src="/ceer.png" alt="CEER Logo" className="ceer-logo" />
-              <div className="logo-divider"></div>
               <img src="/CMRCET.jpeg" alt="CMRCET Logo" className="cmrcet-logo-nav" />
+              <div className="logo-divider"></div>
+              <img src="/ceer.png" alt="CEER Logo" className="ceer-logo" />
             </div>
           </div>
           <div className="nav-links">
@@ -42,6 +42,7 @@ function App() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, ease: smoothEase }}
             >
+              <span className="welcome-text">Welcome!</span>
               <div className="left-subtitle">CENTER FOR ENGINEERING EDUCATION & RESEARCH</div>
               <h1 className="split-headline">
                 <span className="text-blue">Dynamic</span> learning.<br />
@@ -88,27 +89,27 @@ function App() {
 
       {/* Stats and CTA Section */}
       <section className="stats-banner-section">
-      <div className="split-cta-group">
-        <button className="btn-get-app-large primary">Explore Programs</button>
-        <button className="btn-get-app-large outline">Watch Video</button>
-      </div>
-      <div className="split-stats">
-        <div className="stat-item">
-          <h3>500+</h3>
-          <p>Innovators</p>
+        <div className="split-cta-group">
+          <button className="btn-get-app-large primary">Explore Programs</button>
+          <button className="btn-get-app-large outline">Watch Video</button>
         </div>
-        <div className="stat-divider"></div>
-        <div className="stat-item">
-          <h3>20+</h3>
-          <p>Projects</p>
+        <div className="split-stats">
+          <div className="stat-item">
+            <h3>500+</h3>
+            <p>Innovators</p>
+          </div>
+          <div className="stat-divider"></div>
+          <div className="stat-item">
+            <h3>20+</h3>
+            <p>Projects</p>
+          </div>
+          <div className="stat-divider"></div>
+          <div className="stat-item">
+            <h3>100%</h3>
+            <p>Experiential</p>
+          </div>
         </div>
-        <div className="stat-divider"></div>
-        <div className="stat-item">
-          <h3>100%</h3>
-          <p>Experiential</p>
-        </div>
-      </div>
-    </section >
+      </section >
     </>
   );
 }

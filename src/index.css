@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap');
 
 :root {
   /* Vibrant Sky Blue Theme (Energetic, NOT dull, NOT white) */
@@ -148,7 +148,7 @@ body {
 }
 
 .ceer-logo {
-  height: 4.5rem;
+  height: 2rem;
   width: auto;
   object-fit: contain;
 }
@@ -240,7 +240,8 @@ body {
 
 /* Left Side */
 .split-left {
-  flex: 1;
+  flex: 1.35;
+  /* Increased width to accommodate nav links and prevent overlap */
   background-color: var(--bg-main);
   display: flex;
   align-items: center;
@@ -266,6 +267,16 @@ body {
 .left-content-wrapper {
   max-width: 600px;
   padding-top: 4rem;
+}
+
+.welcome-text {
+  font-family: 'Caveat', cursive;
+  font-size: 3.5rem;
+  color: var(--brand-orange);
+  display: block;
+  margin-bottom: 0.25rem;
+  transform: rotate(-3deg);
+  transform-origin: left bottom;
 }
 
 .left-subtitle {
@@ -302,12 +313,12 @@ body {
 }
 
 .split-description {
-  font-size: 1.1rem;
-  color: var(--text-muted);
+  font-size: 1.25rem;
+  color: var(--text-main);
   font-weight: 500;
-  line-height: 1.6;
+  line-height: 1.7;
   margin-bottom: 2.5rem;
-  max-width: 520px;
+  max-width: 650px;
 }
 
 /* Move CTAs to Banner */
@@ -720,4 +731,131 @@ body {
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--text-main);
+}
+
+/* ==========================================================
+   LAPTOP RESPONSIVENESS (1440px -> 1024px)
+   Fluid scaling for all desktop/laptop monitors
+   ========================================================== */
+
+/* Large Laptops (e.g. 15" MacBook Pro, 1440px displays) */
+@media (max-width: 1440px) {
+  .split-headline {
+    font-size: clamp(2.5rem, 4vw, 4rem);
+  }
+
+  .nav-links {
+    gap: 2.5rem;
+  }
+
+  .ceer-logo {
+    height: 4rem;
+  }
+
+  .left-content-wrapper {
+    max-width: 500px;
+  }
+}
+
+/* Medium Laptops (e.g. 13" MacBook, 1280px displays) */
+@media (max-width: 1280px) {
+  .split-nav {
+    padding: 1.5rem 3%;
+  }
+
+  .logo-pill {
+    padding: 6px 12px;
+    gap: 12px;
+  }
+
+  .ceer-logo {
+    height: 3.5rem;
+  }
+
+  .cmrcet-logo-nav {
+    height: 3rem;
+  }
+
+  .nav-links {
+    gap: 1.5rem;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  .btn-nav-signup {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+  }
+
+  .btn-nav-login {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+
+  .split-headline {
+    font-size: clamp(2.2rem, 3.5vw, 3.5rem);
+    margin-bottom: 1rem;
+  }
+
+  .split-description {
+    font-size: 1rem;
+    max-width: 440px;
+  }
+
+  .split-left {
+    padding-left: 6%;
+  }
+}
+
+/* Small Laptops (e.g. 11" laptops, iPad Pro Landscape, 1024px displays) */
+@media (max-width: 1024px) {
+  .split-nav {
+    padding: 1.5rem 2%;
+  }
+
+  .nav-links {
+    gap: 1.2rem;
+  }
+
+  .nav-action {
+    gap: 8px;
+  }
+
+  .logo-pill {
+    padding: 4px 10px;
+    gap: 10px;
+    height: auto;
+  }
+
+  .ceer-logo {
+    height: 3rem;
+  }
+
+  .cmrcet-logo-nav {
+    height: 2.5rem;
+  }
+
+  .nav-links a {
+    font-size: 0.85rem;
+  }
+
+  .split-headline {
+    font-size: clamp(2rem, 3vw, 2.8rem);
+  }
+
+  .split-description {
+    font-size: 0.95rem;
+    max-width: 400px;
+  }
+
+  .btn-get-app-large {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+
+  .split-left {
+    padding-left: 4%;
+  }
 }
