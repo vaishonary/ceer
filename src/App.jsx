@@ -6,6 +6,47 @@ function App() {
   const [loading, setLoading] = useState(true);
   const smoothEase = [0.16, 1, 0.3, 1];
 
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    show: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.15,
+        delayChildren: 0.1,
+      }
+    }
+  };
+
+  const itemFadeUp = {
+    hidden: { opacity: 0, y: 30 },
+    show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: smoothEase } }
+  };
+
+  const itemFadeDown = {
+    hidden: { opacity: 0, y: -30 },
+    show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: smoothEase } }
+  };
+  
+  const itemFadeIn = {
+    hidden: { opacity: 0 },
+    show: { opacity: 1, transition: { duration: 1.2, ease: smoothEase } }
+  };
+
+  const itemImageReveal = {
+    hidden: { opacity: 0, x: 150 },
+    show: { opacity: 1, x: 0, transition: { duration: 1.2, ease: smoothEase } }
+  };
+
+  const itemText3D = {
+    hidden: { opacity: 0, rotateX: 90, y: 30 },
+    show: { opacity: 1, rotateX: 0, y: 0, transition: { duration: 0.9, ease: smoothEase } }
+  };
+
+  const pathDraw = {
+    hidden: { pathLength: 0, opacity: 0 },
+    show: { pathLength: 1, opacity: 1, transition: { duration: 2, ease: "easeInOut" } }
+  };
+
   useEffect(() => {
     const timer = setTimeout(() => {
       setLoading(false);
@@ -71,13 +112,13 @@ function App() {
       ) : (
         <motion.div
           key="main-app"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8 }}
+          variants={containerVariants}
+          initial="hidden"
+          animate="show"
         >
           <div className="vibrant-split-container">
         {/* Top Navigation */}
-        <header className="split-nav">
+        <motion.header className="split-nav" variants={itemFadeDown}>
           <div className="nav-brand">
             <div className="logo-pill">
               <img src="/CMRCET.jpeg" alt="CMRCET Logo" className="cmrcet-logo-nav" />
@@ -97,64 +138,67 @@ function App() {
               Register now <ArrowRight size={16} className="btn-arrow" />
             </button>
           </div>
-        </header>
+        </motion.header>
 
         {/* Main Split Content */}
         <main className="split-main">
 
           {/* Left Side: Dark Text Area */}
           <div className="split-left">
-            <motion.div
-              className="left-content-wrapper"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 1, ease: smoothEase }}
-            >
-              <span className="welcome-text">Welcome!</span>
-              <div className="left-subtitle">CENTER FOR ENGINEERING EDUCATION & RESEARCH</div>
-              <h1 className="split-headline">
-                <span className="text-blue">Dynamic</span> learning.<br />
-                <span className="text-outline">Experiential</span><br />
-                <span className="text-gradient">projects.</span>
+            <div className="left-content-wrapper">
+              <motion.span className="welcome-text" variants={itemFadeUp}>Welcome!</motion.span>
+              <motion.div className="left-subtitle" variants={itemFadeUp}>CENTER FOR ENGINEERING EDUCATION & RESEARCH</motion.div>
+              <h1 className="split-headline" style={{ perspective: 1000 }}>
+                <motion.div variants={itemText3D}>
+                  <span className="text-blue">Dynamic</span> learning.<br />
+                </motion.div>
+                <motion.div variants={itemText3D}>
+                  <span className="text-outline">Experiential</span><br />
+                </motion.div>
+                <motion.div variants={itemText3D}>
+                  <span className="text-gradient">projects.</span>
+                </motion.div>
               </h1>
 
 
-            </motion.div>
+            </div>
             {/* Left Side Lines (Outside) */}
-            <div className="decorative-border-lines left-lines">
+            <motion.div className="decorative-border-lines left-lines" variants={itemFadeIn}>
               <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line dark-stroke l-a">
-                <polyline points="100,0 40,150 85,250 30,550 95,650 45,850 100,1000" />
+                <motion.polyline points="100,0 40,150 85,250 30,550 95,650 45,850 100,1000" variants={pathDraw} />
               </svg>
               <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line dark-stroke l-b">
-                <polyline points="100,0 70,100 60,300 60,500 70,700 70,900 100,1000" />
+                <motion.polyline points="100,0 70,100 60,300 60,500 70,700 70,900 100,1000" variants={pathDraw} />
               </svg>
-            </div>
-          </div>
+            </motion.div>
+          <motion.div className="classcom-watermark" variants={itemFadeIn}>ClassCom.</motion.div>
+</div>
 
           {/* Right Side: Vibrant Mesh & Glass UI */}
-          <div className="split-right">
+          <motion.div className="split-right" variants={itemImageReveal}>
             {/* Decorative Topographic Lines mimicking the border shape (Intersecting) */}
             <div className="decorative-border-lines right-lines">
               <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l1">
-                <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
+                @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lobster&display=swap');
+                <motion.polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" variants={pathDraw} />
               </svg>
               <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l2">
-                <polyline points="100,0 30,100 90,300 20,500 100,700 30,900 100,1000" />
+                <motion.polyline points="100,0 30,100 90,300 20,500 100,700 30,900 100,1000" variants={pathDraw} />
               </svg>
               <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l3">
-                <polyline points="100,0 70,100 60,300 60,500 70,700 70,900 100,1000" />
+                <motion.polyline points="100,0 70,100 60,300 60,500 70,700 70,900 100,1000" variants={pathDraw} />
               </svg>
               <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l4">
-                <polyline points="100,0 40,150 85,250 30,550 95,650 45,850 100,1000" />
+                <motion.polyline points="100,0 40,150 85,250 30,550 95,650 45,850 100,1000" variants={pathDraw} />
               </svg>
             </div>
 
-          </div>
+          </motion.div>
         </main>
       </div>
 
       {/* Stats and CTA Section */}
-      <section className="stats-banner-section">
+      <motion.section className="stats-banner-section" variants={itemFadeUp}>
         <div className="split-cta-group">
           <button className="btn-get-app-large primary">Explore Programs</button>
           <button className="btn-get-app-large outline">Watch Video</button>
@@ -175,7 +219,7 @@ function App() {
             <p>Experiential</p>
           </div>
         </div>
-      </section >
+      </motion.section >
         </motion.div>
       )}
     </AnimatePresence>
