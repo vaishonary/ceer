@@ -6,6 +6,7 @@ function App() {
   const smoothEase = [0.16, 1, 0.3, 1];
 
   return (
+    <>
     <div className="vibrant-split-container">
       {/* Top Navigation */}
       <header className="split-nav">
@@ -50,26 +51,35 @@ function App() {
               CEER has been established in the year 2018 with a goal of training the students to meet the dynamic needs of the society. CEER provides a platform for students through experiential learning, project based learning and service based learning through EPICS. CEER has extended its wings to engineering educators through certification programs and teaching and learning pedagogies.
             </p>
           </motion.div>
-
-          {/* Decorative Topographic Lines mimicking the border shape */}
-          <div className="decorative-border-lines">
-            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line l1">
-              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
+          {/* Left Side Lines (Outside) */}
+          <div className="decorative-border-lines left-lines">
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line dark-stroke l-a">
+              <polyline points="100,0 40,150 85,250 30,550 95,650 45,850 100,1000" />
             </svg>
-            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line l2">
-              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
-            </svg>
-            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line l3">
-              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
-            </svg>
-            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line l4">
-              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line dark-stroke l-b">
+              <polyline points="100,0 70,100 60,300 60,500 70,700 70,900 100,1000" />
             </svg>
           </div>
         </div>
 
         {/* Right Side: Vibrant Mesh & Glass UI */}
         <div className="split-right">
+          {/* Decorative Topographic Lines mimicking the border shape (Intersecting) */}
+          <div className="decorative-border-lines right-lines">
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l1">
+              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
+            </svg>
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l2">
+              <polyline points="100,0 30,100 90,300 20,500 100,700 30,900 100,1000" />
+            </svg>
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l3">
+              <polyline points="100,0 70,100 60,300 60,500 70,700 70,900 100,1000" />
+            </svg>
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l4">
+              <polyline points="100,0 40,150 85,250 30,550 95,650 45,850 100,1000" />
+            </svg>
+          </div>
+
           {/* Mesh Gradient Background */}
           <div className="mesh-gradient-bg"></div>
           
