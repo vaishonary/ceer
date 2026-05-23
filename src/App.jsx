@@ -13,12 +13,13 @@ function App() {
           <img src="/ceer.png" alt="CEER Logo" className="ceer-logo" />
         </div>
         <div className="nav-links">
-          <a href="#">Features</a>
-          <a href="#">Updates</a>
-          <a href="#">Community</a>
+          <a href="#">Home</a>
+          <a href="#">Platform</a>
+          <a href="#">Educators</a>
+          <a href="#">About</a>
         </div>
         <div className="nav-action">
-          <button className="btn-get-app">Get Started</button>
+          <img src="/CMRCET.jpeg" alt="CMRCET Logo" className="cmrcet-logo-nav" />
         </div>
       </header>
 
@@ -33,21 +34,20 @@ function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, ease: smoothEase }}
           >
+            <div className="left-subtitle">CENTER FOR ENGINEERING EDUCATION & RESEARCH</div>
             <h1 className="split-headline">
-              <span className="text-blue">Empower</span> your<br/>
-              learning. <span className="text-outline">Innovate</span><br/>
-              <span className="text-gradient">your future.</span>
+              <span className="text-blue">Dynamic</span> learning.<br/>
+              <span className="text-outline">Experiential</span><br/>
+              <span className="text-gradient">projects.</span>
             </h1>
             
             <p className="split-description">
-              Open a free account in minutes right from your phone, and dive into experiential learning and engineering research.
+              CEER has been established in the year 2018 with a goal of training the students to meet the dynamic needs of the society. CEER provides a platform for students through experiential learning, project based learning and service based learning through EPICS. CEER has extended its wings to engineering educators through certification programs and teaching and learning pedagogies.
             </p>
 
             <div className="split-cta-group">
-              <div className="email-input-group">
-                <input type="email" placeholder="Enter your email" className="email-input" />
-                <button className="btn-get-app-large">Get Started</button>
-              </div>
+              <button className="btn-get-app-large primary">Explore Programs</button>
+              <button className="btn-get-app-large outline">Watch Video</button>
             </div>
 
             <div className="split-stats">
@@ -82,8 +82,8 @@ function App() {
           >
             {/* Floating Top Widget */}
             <motion.div 
-              className="glass-widget top-widget"
-              animate={{ y: [-10, 10, -10] }}
+              className="glass-widget premium-glass top-widget"
+              animate={{ y: [-5, 5, -5] }}
               transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
             >
               <div className="widget-header">
@@ -94,7 +94,7 @@ function App() {
             </motion.div>
 
             {/* Main Glass Card with Image */}
-            <div className="glass-main-card">
+            <div className="glass-main-card premium-glass">
               <div className="card-top-bar">
                 <div className="user-info">
                   <div className="user-avatar">CR</div>
@@ -111,8 +111,8 @@ function App() {
 
               <div className="card-actions">
                 <button className="action-btn blue"><Users size={18} /> Collaborate</button>
-                <button className="action-btn orange"><Play size={18} /> Learn</button>
-                <button className="action-btn light"><BarChart3 size={18} /> Track</button>
+                <button className="action-btn"><Play size={18} /> Learn</button>
+                <button className="action-btn"><BarChart3 size={18} /> Track</button>
               </div>
 
               <div className="transactions-list">
@@ -138,8 +138,8 @@ function App() {
 
             {/* Floating Bottom Widget */}
             <motion.div 
-              className="glass-widget bottom-widget"
-              animate={{ y: [10, -10, 10] }}
+              className="glass-widget premium-glass bottom-widget"
+              animate={{ y: [5, -5, 5] }}
               transition={{ repeat: Infinity, duration: 7, ease: "easeInOut", delay: 1 }}
             >
               <div className="chart-bars">
