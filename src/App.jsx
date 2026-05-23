@@ -1,13 +1,81 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React, { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Play, CheckCircle, BarChart3, Users, ArrowRight } from 'lucide-react';
 
 function App() {
+  const [loading, setLoading] = useState(true);
   const smoothEase = [0.16, 1, 0.3, 1];
 
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 2500);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
-    <>
-      <div className="vibrant-split-container">
+    <AnimatePresence mode="wait">
+      {loading ? (
+        <motion.div
+          key="splash"
+          className="splash-screen-dark"
+          initial={{ y: 0 }}
+          exit={{ y: "-100vh" }}
+          transition={{ duration: 0.8, ease: smoothEase }}
+        >
+          <div className="splash-content-wrapper">
+            <motion.div 
+              className="splash-logo-container"
+              initial={{ opacity: 0, scale: 0.9, y: 20 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.9, transition: { duration: 0.3 } }}
+              transition={{ duration: 0.8, ease: smoothEase, delay: 0.2 }}
+            >
+              <motion.img 
+                src="/CMRCET.jpeg" 
+                alt="CMRCET Logo" 
+                initial={{ x: -20, opacity: 0 }}
+                animate={{ x: 0, opacity: 1 }}
+                transition={{ delay: 0.4, duration: 0.6 }}
+              />
+              <motion.div 
+                className="logo-divider"
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: 60, opacity: 1 }}
+                transition={{ delay: 0.6, duration: 0.4 }}
+              ></motion.div>
+              <motion.img 
+                src="/ceer.png" 
+                alt="CEER Logo" 
+                initial={{ x: 20, opacity: 0 }}
+                animate={{ x: 0, opacity: 1 }}
+                transition={{ delay: 0.4, duration: 0.6 }}
+              />
+            </motion.div>
+            
+            <motion.div 
+              className="splash-loading-track"
+              initial={{ opacity: 0, width: 0 }}
+              animate={{ opacity: 1, width: 250 }}
+              exit={{ opacity: 0, transition: { duration: 0.3 } }}
+              transition={{ delay: 0.8, duration: 0.6, ease: smoothEase }}
+            >
+              <motion.div 
+                className="splash-loading-bar"
+                animate={{ x: ["-100%", "300%"] }}
+                transition={{ repeat: Infinity, duration: 1.5, ease: "linear" }}
+              />
+            </motion.div>
+          </div>
+        </motion.div>
+      ) : (
+        <motion.div
+          key="main-app"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8 }}
+        >
+          <div className="vibrant-split-container">
         {/* Top Navigation */}
         <header className="split-nav">
           <div className="nav-brand">
@@ -24,9 +92,9 @@ function App() {
             <a href="#">About</a>
           </div>
           <div className="nav-action">
-            <button className="btn-nav-login">Sign In</button>
+            <button className="btn-nav-login">Sign in</button>
             <button className="btn-nav-signup">
-              Register Now <ArrowRight size={16} className="btn-arrow" />
+              Register now <ArrowRight size={16} className="btn-arrow" />
             </button>
           </div>
         </header>
@@ -108,7 +176,9 @@ function App() {
           </div>
         </div>
       </section >
-    </>
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 }
 
