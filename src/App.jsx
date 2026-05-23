@@ -6,22 +6,16 @@ function App() {
   const smoothEase = [0.16, 1, 0.3, 1];
 
   return (
-    <div className="portfolio-container">
-      {/* Blueprint Grid Background */}
-      <div className="grid-overlay"></div>
-      
-      {/* Giant watermark letter "C" in the background for 3D depth */}
-      <div className="background-watermark">C</div>
-
-      {/* Floating Dark Capsule Navbar (From Samantha William & Prodmast reference) */}
+    <div className="portfolio-container hero-bg-image">
+      {/* Floating Glassmorphic Navbar */}
       <motion.nav 
-        className="floating-nav-capsule"
+        className="glass-nav"
         initial={{ opacity: 0, y: -30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, ease: smoothEase }}
       >
         <div className="nav-brand-group">
-          {/* Scaled CEER Logo (Perfect alignment) */}
+          {/* Scaled CEER Logo */}
           <div className="brand-logo-ceer">
             <div className="logo-text-stack">
               <span className="line-cf">CENTRE FOR</span>
@@ -37,119 +31,48 @@ function App() {
           <img src="/CMRCET.jpeg" alt="CMRCET" className="brand-logo-cmr" />
         </div>
 
-        <div className="nav-links-group">
+        <div className="nav-actions-group">
           <a href="#courses" className="nav-link-item">Courses</a>
           <a href="#about" className="nav-link-item">Manifesto</a>
-        </div>
-
-        <div className="nav-actions-group">
-          <button className="nav-btn-text">
-            <LogIn size={14} />
-            <span>Login</span>
-          </button>
-          <button className="nav-btn-primary">
-            <span>Register</span>
-            <ChevronRight size={14} />
-          </button>
         </div>
       </motion.nav>
 
       {/* Main Container */}
-      <main className="portfolio-main">
+      <main className="portfolio-main glass-hero-main">
         
-        {/* Hero Section */}
-        <section className="hero-custom-section">
-          <div className="hero-custom-grid">
-            
-            {/* Left Column: Hand-drawn & Bold Typography */}
-            <div className="hero-content-column">
-              <motion.div
-                initial={{ opacity: 0, x: -40 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 1.2, ease: smoothEase, delay: 0.15 }}
-              >
-                <div className="hero-department-badge">
-                  <Sparkles size={12} className="badge-sparkle-icon" />
-                  <span>CMRCET Department of Innovation</span>
-                </div>
-
-                <h1 className="hero-headline">
-                  The Center for <br />
-                  Engineering <br />
-                  <span className="highlight-word-container">
-                    Education
-                    <svg className="handdrawn-line" viewBox="0 0 100 10" preserveAspectRatio="none">
-                      <path d="M0,7 C30,2 70,2 100,7" stroke="#009FE3" strokeWidth="4" fill="none" strokeLinecap="round" />
-                    </svg>
-                  </span> & Research
-                </h1>
-
-                <p className="hero-paragraph">
-                  Established in 2018 with a goal of training students to meet the dynamic needs of society. CEER provides a platform through experiential, project-based, and service-based learning. Under our umbrella, freshman students transition into creators, engineers, and social innovators.
-                </p>
-
-                <div className="hero-buttons-group">
-                  <a href="#courses" className="pill-btn-dark">
-                    <span>Explore Courses</span>
-                    <ArrowRight size={16} />
-                  </a>
-                  <a href="#about" className="pill-btn-outline">
-                    <span>Our Mission</span>
-                  </a>
-                </div>
-
-                {/* IUCEE Collab Section (Clause style badge) */}
-                <div className="collab-badge-box">
-                  <div className="collab-avatars">
-                    <div className="avatar av-1"><GraduationCap size={14} /></div>
-                    <div className="avatar av-2"><Compass size={14} /></div>
-                    <div className="avatar av-3"><Users size={14} /></div>
-                  </div>
-                  <div className="collab-text">
-                    <span className="collab-lbl">GLOBAL COLLABORATION</span>
-                    <span className="collab-name">Indo Universal Collaboration for Engineering Education (IUCEE)</span>
-                  </div>
-                </div>
-
-              </motion.div>
+        {/* Glassmorphic Hero Section */}
+        <section className="glass-hero-section">
+          <motion.div
+            className="glass-card"
+            initial={{ opacity: 0, scale: 0.95, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 1.2, ease: smoothEase, delay: 0.2 }}
+          >
+            <div className="hero-department-badge glass-badge">
+              <Sparkles size={12} />
+              <span>CMRCET Department of Innovation</span>
             </div>
 
-            {/* Right Column: 3D Collage with Overlapping Circles & Shapes (WonderKids + Samantha William style) */}
-            <div className="hero-visual-column">
-              <motion.div
-                className="custom-visual-wrapper"
-                initial={{ opacity: 0, scale: 0.95, rotate: -1 }}
-                animate={{ opacity: 1, scale: 1, rotate: 0 }}
-                transition={{ duration: 1.4, ease: smoothEase, delay: 0.3 }}
-              >
-                {/* Main Image in clean, thick-bordered card */}
-                <div className="visual-card-main">
-                  <img src="/college.webp" alt="CMRCET Campus" className="main-collage-img" />
-                  <div className="visual-card-label">CMRCET Campus Hub</div>
-                </div>
+            <h1 className="glass-headline">
+              CEER - Center for <br/>
+              Engineering Education <br/>
+              and Research
+            </h1>
 
-                {/* Overlapping circular image with dashed border (WonderKids & Clause reference) */}
-                <div className="visual-circle-offset">
-                  <div className="circle-border-dashed"></div>
-                  <img src="/college2.webp" alt="CEER Innovation" className="offset-circle-img" />
-                </div>
+            <p className="glass-paragraph">
+              CEER has been established in the year 2018 with a goal of training the students to meet the dynamic needs of the society. CEER provides a platform for students through experiential learning, project based learning and service based learning through EPICS. CEER has extended its wings to engineering educators through certification programs and teaching and learning pedagogies.
+            </p>
 
-                {/* Abstract Handdrawn Arrow indicating motion/process */}
-                <div className="handdrawn-arrow-indicator">
-                  <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
-                    <path d="M10,10 Q35,5 45,35 M45,35 L38,30 M45,35 L48,25" stroke="#009FE3" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </div>
-
-                {/* Stat Pill */}
-                <div className="visual-floating-badge">
-                  <span className="stat-num">Est.</span>
-                  <span className="stat-text">2018</span>
-                </div>
-              </motion.div>
+            <div className="glass-buttons-group">
+              <a href="#courses" className="glass-btn-primary">
+                <span>Explore Courses</span>
+                <ArrowRight size={16} />
+              </a>
+              <a href="#about" className="glass-btn-outline">
+                <span>Our Mission</span>
+              </a>
             </div>
-
-          </div>
+          </motion.div>
         </section>
 
         {/* Section: Courses (Detailed pathways with index-card styling) */}
