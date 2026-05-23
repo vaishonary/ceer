@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@600;700&display=swap');
 
 :root {
   /* Vibrant Sky Blue Theme (Energetic, NOT dull, NOT white) */
@@ -21,6 +21,10 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+html, body {
+  overscroll-behavior: none;
 }
 
 body {
@@ -148,7 +152,7 @@ body {
 }
 
 .ceer-logo {
-  height: 2rem;
+  height: 2.5rem;
   width: auto;
   object-fit: contain;
 }
@@ -270,7 +274,7 @@ body {
 }
 
 .welcome-text {
-  font-family: 'Caveat', cursive;
+  font-family: 'Dancing Script', cursive;
   font-size: 3.5rem;
   color: var(--brand-orange);
   display: block;
@@ -748,9 +752,6 @@ body {
     gap: 2.5rem;
   }
 
-  .ceer-logo {
-    height: 4rem;
-  }
 
   .left-content-wrapper {
     max-width: 500px;
@@ -768,9 +769,6 @@ body {
     gap: 12px;
   }
 
-  .ceer-logo {
-    height: 3.5rem;
-  }
 
   .cmrcet-logo-nav {
     height: 3rem;
@@ -829,9 +827,6 @@ body {
     height: auto;
   }
 
-  .ceer-logo {
-    height: 3rem;
-  }
 
   .cmrcet-logo-nav {
     height: 2.5rem;

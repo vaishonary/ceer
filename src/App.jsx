@@ -50,9 +50,7 @@ function App() {
                 <span className="text-gradient">projects.</span>
               </h1>
 
-              <p className="split-description">
-                CEER has been established in the year 2018 with a goal of training the students to meet the dynamic needs of the society. CEER provides a platform for students through experiential learning, project based learning and service based learning through EPICS. CEER has extended its wings to engineering educators through certification programs and teaching and learning pedagogies.
-              </p>
+
             </motion.div>
             {/* Left Side Lines (Outside) */}
             <div className="decorative-border-lines left-lines">
