@@ -50,6 +50,22 @@ function App() {
               CEER has been established in the year 2018 with a goal of training the students to meet the dynamic needs of the society. CEER provides a platform for students through experiential learning, project based learning and service based learning through EPICS. CEER has extended its wings to engineering educators through certification programs and teaching and learning pedagogies.
             </p>
           </motion.div>
+
+          {/* Decorative Topographic Lines mimicking the border shape */}
+          <div className="decorative-border-lines">
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line l1">
+              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
+            </svg>
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line l2">
+              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
+            </svg>
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line l3">
+              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
+            </svg>
+            <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line l4">
+              <polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" />
+            </svg>
+          </div>
         </div>
 
         {/* Right Side: Vibrant Mesh & Glass UI */}
@@ -139,31 +155,32 @@ function App() {
         </div>
 
       </main>
-
-      {/* Stats and CTA Section */}
-      <section className="stats-banner-section">
-        <div className="split-cta-group">
-          <button className="btn-get-app-large primary">Explore Programs</button>
-          <button className="btn-get-app-large outline">Watch Video</button>
-        </div>
-        <div className="split-stats">
-          <div className="stat-item">
-            <h3>500+</h3>
-            <p>Innovators</p>
-          </div>
-          <div className="stat-divider"></div>
-          <div className="stat-item">
-            <h3>20+</h3>
-            <p>Projects</p>
-          </div>
-          <div className="stat-divider"></div>
-          <div className="stat-item">
-            <h3>100%</h3>
-            <p>Experiential</p>
-          </div>
-        </div>
-      </section>
     </div>
+
+    {/* Stats and CTA Section */}
+    <section className="stats-banner-section">
+      <div className="split-cta-group">
+        <button className="btn-get-app-large primary">Explore Programs</button>
+        <button className="btn-get-app-large outline">Watch Video</button>
+      </div>
+      <div className="split-stats">
+        <div className="stat-item">
+          <h3>500+</h3>
+          <p>Innovators</p>
+        </div>
+        <div className="stat-divider"></div>
+        <div className="stat-item">
+          <h3>20+</h3>
+          <p>Projects</p>
+        </div>
+        <div className="stat-divider"></div>
+        <div className="stat-item">
+          <h3>100%</h3>
+          <p>Experiential</p>
+        </div>
+      </div>
+    </section>
+    </>
   );
 }
 
