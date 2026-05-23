@@ -10,7 +10,11 @@ function App() {
       {/* Top Navigation */}
       <header className="split-nav">
         <div className="nav-brand">
-          <img src="/ceer.png" alt="CEER Logo" className="ceer-logo" />
+          <div className="logo-pill">
+            <img src="/ceer.png" alt="CEER Logo" className="ceer-logo" />
+            <div className="logo-divider"></div>
+            <img src="/CMRCET.jpeg" alt="CMRCET Logo" className="cmrcet-logo-nav" />
+          </div>
         </div>
         <div className="nav-links">
           <a href="#">Home</a>
@@ -19,7 +23,8 @@ function App() {
           <a href="#">About</a>
         </div>
         <div className="nav-action">
-          <img src="/CMRCET.jpeg" alt="CMRCET Logo" className="cmrcet-logo-nav" />
+          <button className="btn-nav-login">Sign In</button>
+          <button className="btn-nav-signup">Sign Up</button>
         </div>
       </header>
 
@@ -44,28 +49,6 @@ function App() {
             <p className="split-description">
               CEER has been established in the year 2018 with a goal of training the students to meet the dynamic needs of the society. CEER provides a platform for students through experiential learning, project based learning and service based learning through EPICS. CEER has extended its wings to engineering educators through certification programs and teaching and learning pedagogies.
             </p>
-
-            <div className="split-cta-group">
-              <button className="btn-get-app-large primary">Explore Programs</button>
-              <button className="btn-get-app-large outline">Watch Video</button>
-            </div>
-
-            <div className="split-stats">
-              <div className="stat-item">
-                <h3>500+</h3>
-                <p>Innovators</p>
-              </div>
-              <div className="stat-divider"></div>
-              <div className="stat-item">
-                <h3>20+</h3>
-                <p>Projects</p>
-              </div>
-              <div className="stat-divider"></div>
-              <div className="stat-item">
-                <h3>100%</h3>
-                <p>Experiential</p>
-              </div>
-            </div>
           </motion.div>
         </div>
 
@@ -156,6 +139,30 @@ function App() {
         </div>
 
       </main>
+
+      {/* Stats and CTA Section */}
+      <section className="stats-banner-section">
+        <div className="split-cta-group">
+          <button className="btn-get-app-large primary">Explore Programs</button>
+          <button className="btn-get-app-large outline">Watch Video</button>
+        </div>
+        <div className="split-stats">
+          <div className="stat-item">
+            <h3>500+</h3>
+            <p>Innovators</p>
+          </div>
+          <div className="stat-divider"></div>
+          <div className="stat-item">
+            <h3>20+</h3>
+            <p>Projects</p>
+          </div>
+          <div className="stat-divider"></div>
+          <div className="stat-item">
+            <h3>100%</h3>
+            <p>Experiential</p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
