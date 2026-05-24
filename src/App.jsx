@@ -179,7 +179,6 @@ function App() {
             {/* Decorative Topographic Lines mimicking the border shape (Intersecting) */}
             <div className="decorative-border-lines right-lines">
               <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l1">
-                @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lobster&display=swap');
                 <motion.polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" variants={pathDraw} />
               </svg>
               <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l2">

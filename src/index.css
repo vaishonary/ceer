@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Alex+Brush&display=swap');
 
 :root {
   /* Vibrant Sky Blue Theme (Energetic, NOT dull, NOT white) */
@@ -274,13 +274,15 @@ body {
 }
 
 .welcome-text {
-  font-family: 'Lobster', cursive;
-  font-size: 3.8rem;
+  font-family: 'Alex Brush', cursive;
+  font-size: 4rem;
+  font-weight: 400;
   color: var(--brand-orange);
   display: block;
   margin-bottom: 0.25rem;
-  transform: rotate(-3deg);
+  transform: rotate(-2deg);
   transform-origin: left bottom;
+  letter-spacing: 0.02em;
 }
 
 .left-subtitle {
