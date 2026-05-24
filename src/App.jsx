@@ -108,6 +108,7 @@ function App() {
               />
             </motion.div>
           </div>
+          <div className="splash-classcom">ClassCom.</div>
         </motion.div>
       ) : (
         <motion.div

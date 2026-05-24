@@ -23,7 +23,8 @@
   padding: 0;
 }
 
-html, body {
+html,
+body {
   overscroll-behavior: none;
 }
 
@@ -139,11 +140,12 @@ body {
   align-items: center;
   background: white;
   padding: 8px 15px;
-  border-radius: 50px;
-  box-shadow: 0 4px 15px rgba(8, 47, 73, 0.08);
+  border-radius: 30px;
+  box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.15), -8px -8px 15px rgba(255, 255, 255, 0.7);
   gap: 15px;
   height: 64px;
 }
+
 
 .logo-divider {
   width: 1px;
@@ -304,14 +306,29 @@ body {
 
 .classcom-watermark {
   position: absolute;
-  bottom: 2rem;
-  left: 8%;
+  bottom: 1rem;
+  left: 2%;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: rgba(8, 47, 73, 0.2);
+  letter-spacing: 0.5px;
+  z-index: 10;
+}
+
+
+.splash-classcom {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
   font-family: 'Outfit', sans-serif;
   font-weight: 800;
   font-size: 1.5rem;
   color: rgba(8, 47, 73, 0.4);
   letter-spacing: 0.5px;
   z-index: 10;
+  opacity: 0.6;
 }
 
 .text-blue {
