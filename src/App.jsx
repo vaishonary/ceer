@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Play, CheckCircle, BarChart3, Users, ArrowRight } from 'lucide-react';
+import { Play, CheckCircle, BarChart3, Users, ArrowRight, Mail, Phone, MapPin, Twitter, Linkedin, Github } from 'lucide-react';
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -219,7 +219,93 @@ function App() {
             <p>Experiential</p>
           </div>
         </div>
-      </motion.section >
+      </motion.section>
+
+      {/* About CEER Section */}
+      <motion.section className="about-ceer-section" variants={itemFadeUp}>
+        <h2 className="section-title">About CEER</h2>
+        <div className="about-content">
+          <p>
+            The Center for Engineering Education & Research (CEER) at CMRCET is a dedicated hub for fostering innovation, experiential learning, and advanced technical skills among students and educators. We bridge the gap between traditional academics and modern industry requirements through project-based learning and hands-on experiences.
+          </p>
+          <p style={{ marginTop: '1rem' }}>
+            Our mission is to cultivate a dynamic environment where ideas flourish, research thrives, and the next generation of engineers is empowered to solve real-world problems.
+          </p>
+        </div>
+      </motion.section>
+
+      {/* Head of Department Section */}
+      <motion.section className="hod-section" variants={itemFadeUp}>
+        <h2 className="section-title">Head of the Department</h2>
+        <div className="hod-layout">
+          <div className="hod-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=256&auto=format&fit=crop" alt="Head of Department" />
+          </div>
+          <div className="hod-content">
+            <h3>Dr. John Doe</h3>
+            <p style={{ marginBottom: '1rem', color: 'var(--brand-blue)', fontWeight: '600' }}>Professor & Head, CEER</p>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p style={{ marginTop: '1rem' }}>
+              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+          </div>
+        </div>
+      </motion.section>
+
+      {/* Footer */}
+      <footer className="site-footer">
+        <div className="footer-grid">
+          <div className="footer-col brand-col">
+            <img src="/ceer.png" alt="CEER Logo" className="footer-logo" />
+            <p className="footer-desc">
+              Empowering the next generation of engineers through experiential learning and innovation.
+            </p>
+            <div className="footer-socials">
+              <a href="#" className="social-icon"><Twitter size={20} /></a>
+              <a href="#" className="social-icon"><Linkedin size={20} /></a>
+              <a href="#" className="social-icon"><Github size={20} /></a>
+            </div>
+          </div>
+          
+          <div className="footer-col links-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Platform</a></li>
+              <li><a href="#">Educators</a></li>
+              <li><a href="#">About CEER</a></li>
+            </ul>
+          </div>
+          
+          <div className="footer-col contact-col">
+            <h4>Contact Us</h4>
+            <ul>
+              <li>
+                <MapPin size={18} />
+                <span>CMRCET Campus, Kandlakoya, Hyderabad</span>
+              </li>
+              <li>
+                <Phone size={18} />
+                <span>+91 12345 67890</span>
+              </li>
+              <li>
+                <Mail size={18} />
+                <span>contact@ceer.cmrcet.ac.in</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        
+        <div className="footer-bottom">
+          <p className="copyright">&copy; {new Date().getFullYear()} CEER CMRCET. All rights reserved.</p>
+          <div className="crafted-text">
+            Crafted with ❤️ by <span className="crafted-classcom">ClassCom.</span>
+          </div>
+        </div>
+      </footer>
+
         </motion.div>
       )}
     </AnimatePresence>
