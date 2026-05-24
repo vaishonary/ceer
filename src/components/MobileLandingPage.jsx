@@ -1,95 +1,120 @@
 import React, { useState, useEffect } from 'react';
-import { motion } from 'framer-motion';
-import { ArrowRight, Twitter, Linkedin, Github } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { ArrowRight, Twitter, Linkedin, Github, ChevronRight } from 'lucide-react';
 import '../mobile.css';
 
 export default function MobileLandingPage() {
-  // Simple fade-in animation for sections
+  const [loading, setLoading] = useState(true);
+  const smoothEase = [0.16, 1, 0.3, 1];
+
   const fadeUp = {
     hidden: { opacity: 0, y: 30 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.6 } },
+    show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: smoothEase } },
   };
 
+  const itemText3D = {
+    hidden: { opacity: 0, rotateX: 90, y: 30 },
+    show: { opacity: 1, rotateX: 0, y: 0, transition: { duration: 0.9, ease: smoothEase } },
+  };
+
+  const pathDraw = {
+    hidden: { pathLength: 0, opacity: 0 },
+    show: { pathLength: 1, opacity: 1, transition: { duration: 2, ease: "easeInOut" } },
+  };
+
+  useEffect(() => {
+    const timer = setTimeout(() => setLoading(false), 2000);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
-    <motion.div className="mobile-container" initial="hidden" animate="show" exit="hidden">
-      {/* Header */}
-      <header className="mobile-header">
-        <img src="/ceer.png" alt="CEER Logo" className="mobile-logo" />
-        <h1 className="mobile-tagline">Center for Engineering Education & Research</h1>
-      </header>
-
-      {/* Hero Image */}
-      <section className="mobile-hero">
-        <img src="/collage.webp" alt="Hero collage" className="hero-image" />
-      </section>
-
-      {/* About CEER */}
-      <section className="mobile-section" variants={fadeUp}>
-        <h2>About CEER</h2>
-        <p>
-          The Center for Engineering Education & Research (CEER) at CMRCET fosters innovation, experiential learning,
-          and advanced technical skills among students and educators. We bridge the gap between traditional academics
-          and modern industry requirements through project‑based learning and hands‑on experiences.
-        </p>
-      </section>
-
-      {/* Head of Department */}
-      <section className="mobile-section" variants={fadeUp}>
-        <h2>Head of the Department</h2>
-        <div className="hod-mobile">
-          <img
-            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=256&auto=format&fit=crop"
-            alt="Head of Department"
-            className="hod-image"
-          />
-          <div className="hod-info">
-            <h3>Dr. John Doe</h3>
-            <p>Professor &amp; Head, CEER</p>
-            <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
-            </p>
+    <AnimatePresence mode="wait">
+      {loading ? (
+        <motion.div
+          key="m-splash"
+          className="splash-screen-dark"
+          initial={{ y: 0 }}
+          exit={{ y: "-100vh" }}
+          transition={{ duration: 0.8, ease: smoothEase }}
+        >
+          <div className="splash-content-wrapper">
+            <motion.div
+              className="splash-logo-container"
+              initial={{ opacity: 0, scale: 0.9, y: 20 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              transition={{ duration: 0.8, ease: smoothEase, delay: 0.2 }}
+            >
+              <img src="/CMRCET.jpeg" alt="CMRCET Logo" />
+              <div className="logo-divider" />
+              <img src="/ceer.png" alt="CEER Logo" />
+            </motion.div>
           </div>
-        </div>
-      </section>
-
-      {/* Footer */}
-      <footer className="site-footer mobile-footer">
-        <div className="footer-grid">
-          <div className="footer-col brand-col">
-            <img src="/ceer.png" alt="CEER Logo" className="footer-logo" />
-            <p className="footer-desc">
-              Empowering the next generation of engineers through experiential learning and innovation.
-            </p>
-            <div className="footer-socials">
-              <a href="#" className="social-icon"><Twitter size={20} /></a>
-              <a href="#" className="social-icon"><Linkedin size={20} /></a>
-              <a href="#" className="social-icon"><Github size={20} /></a>
+        </motion.div>
+      ) : (
+        <motion.div className="m-container" key="m-app" initial="hidden" animate="show">
+          
+          {/* Mobile Nav */}
+          <motion.header className="m-nav-premium" variants={fadeUp}>
+            <div className="logo-pill m-logo-pill-override">
+              <img src="/CMRCET.jpeg" alt="CMRCET Logo" className="cmrcet-logo-nav" style={{height: '2.5rem'}} />
+              <div className="logo-divider" style={{height: '24px'}} />
+              <img src="/ceer.png" alt="CEER Logo" className="ceer-logo" style={{height: '1.8rem'}} />
             </div>
-          </div>
-          <div className="footer-col links-col">
-            <h4>Quick Links</h4>
-            <ul>
-              <li><a href="#">Home</a></li>
-              <li><a href="#">Platform</a></li>
-              <li><a href="#">Educators</a></li>
-              <li><a href="#">About CEER</a></li>
-            </ul>
-          </div>
-          <div className="footer-col contact-col">
-            <h4>Contact Us</h4>
-            <ul>
-              <li><span>CMRCET Campus, Kandlakoya, Hyderabad</span></li>
-              <li><span>+91 12345 67890</span></li>
-              <li><span>contact@ceer.cmrcet.ac.in</span></li>
-            </ul>
-          </div>
-        </div>
-        <div className="footer-bottom">
-          <p className="copyright">&copy; {new Date().getFullYear()} CEER CMRCET. All rights reserved.</p>
-          <div className="crafted-text">Crafted with ❤️ by <span className="crafted-classcom">ClassCom.</span></div>
-        </div>
-      </footer>
-    </motion.div>
+          </motion.header>
+
+          {/* Hero Section */}
+          <section className="m-hero-premium">
+            <div className="m-hero-text-area">
+              <motion.span className="welcome-text" variants={fadeUp} style={{ fontSize: '3rem' }}>Welcome!</motion.span>
+              <motion.div className="left-subtitle" variants={fadeUp}>CENTER FOR ENGINEERING EDUCATION & RESEARCH</motion.div>
+              
+              <h1 className="split-headline" style={{ perspective: 1000, fontSize: '3rem', lineHeight: '1.1', marginBottom: '2rem' }}>
+                <motion.div variants={itemText3D}>
+                  <span className="text-blue">Dynamic</span> learning.<br />
+                </motion.div>
+                <motion.div variants={itemText3D}>
+                  <span className="text-outline">Experiential</span><br />
+                </motion.div>
+                <motion.div variants={itemText3D}>
+                  <span className="text-gradient">projects.</span>
+                </motion.div>
+              </h1>
+
+              <motion.div className="m-hero-cta" variants={fadeUp}>
+                <button className="btn-get-app-large primary" style={{ width: '100%' }}>Explore Programs</button>
+              </motion.div>
+            </div>
+
+            <motion.div className="m-hero-image-premium" variants={fadeUp}>
+              <img src="/college.webp" alt="Campus Life" />
+              <div className="classcom-watermark m-watermark-override">ClassCom.</div>
+            </motion.div>
+          </section>
+
+          {/* Footer - reuse premium global classes with mobile tweaks */}
+          <footer className="site-footer m-site-footer">
+            <div className="footer-glow" />
+            <div className="footer-grid" style={{ gridTemplateColumns: '1fr', gap: '2rem' }}>
+              <div className="footer-col brand-col" style={{ textAlign: 'center', alignItems: 'center' }}>
+                <img src="/ceer.png" alt="CEER Logo" className="footer-logo" />
+                <p className="footer-desc" style={{ maxWidth: '100%' }}>
+                  Empowering the next generation of engineers through experiential learning and innovation.
+                </p>
+                <div className="footer-socials" style={{ justifyContent: 'center' }}>
+                  <a href="#" className="social-icon"><Twitter size={20} /></a>
+                  <a href="#" className="social-icon"><Linkedin size={20} /></a>
+                  <a href="#" className="social-icon"><Github size={20} /></a>
+                </div>
+              </div>
+            </div>
+            <div className="footer-bottom" style={{ flexDirection: 'column', gap: '1rem', textAlign: 'center' }}>
+              <p className="copyright">&copy; {new Date().getFullYear()} CEER CMRCET. All rights reserved.</p>
+              <div className="crafted-text">Crafted with ❤️ by <span className="crafted-classcom">ClassCom.</span></div>
+            </div>
+          </footer>
+
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 }

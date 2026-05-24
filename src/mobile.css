@@ -1,0 +1,83 @@
+/* mobile.css - Premium Mobile Styles (Mirrors Desktop) */
+.m-container {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Nav */
+.m-nav-premium {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 1rem 0rem;
+  z-index: 100;
+  position: relative;
+}
+.m-logo-pill-override {
+  height: 60px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1), -4px -4px 10px rgba(255, 255, 255, 0.7);
+}
+
+/* Hero Section */
+.m-hero-premium {
+  padding: 2rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.m-hero-text-area {
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.m-hero-cta {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Image Container */
+.m-hero-image-premium {
+  width: 100%;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 10px 15px 35px rgba(0,0,0,0.1);
+  background: white;
+}
+.m-hero-image-premium img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Watermark */
+.m-watermark-override {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  left: auto;
+  top: auto;
+  font-size: 3rem;
+  opacity: 0.15;
+  transform: none;
+  z-index: 5;
+}
+
+/* Footer Adjustments */
+.m-site-footer {
+  margin-top: auto;
+  padding: 3rem 5% 1rem;
+}
+
