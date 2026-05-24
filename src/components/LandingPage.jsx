@@ -172,8 +172,9 @@ export default function LandingPage() {
 
               {/* Right Side: Vibrant Mesh & Glass UI */}
               <motion.div className="split-right" variants={itemImageReveal}>
-                {/* Decorative Topographic Lines mimicking the border shape (Intersecting) */}
-                <div className="decorative-border-lines right-lines">
+                <img src="/collage.webp" alt="Hero collage" className="hero-image" />
+                {/* Decorative Topographic Lines (optional, hidden on mobile) */}
+                <div className="decorative-border-lines right-lines mobile-hidden">
                   <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l1">
                     <motion.polyline points="100,0 50,100 80,300 40,500 90,700 50,900 100,1000" variants={pathDraw} />
                   </svg>

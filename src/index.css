@@ -1162,3 +1162,35 @@ body {
   color: var(--brand-blue);
   letter-spacing: 0.5px;
 }
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .footer-col {
+    padding: 2rem;
+  }
+  .brand-col .footer-logo {
+    height: 4rem;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-footer {
+    padding: 4rem 5% 1rem;
+  }
+  .footer-col {
+    padding: 1.5rem;
+  }
+  .brand-col .footer-logo {
+    height: 3.5rem;
+  }
+  .footer-socials {
+    justify-content: center;
+  }
+}
