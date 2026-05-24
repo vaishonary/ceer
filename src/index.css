@@ -1022,10 +1022,10 @@ body {
 }
 
 .brand-col .footer-logo {
-  height: 3rem;
+  height: 4rem;
   object-fit: contain;
   margin-bottom: 1rem;
-  filter: brightness(0) invert(1);
+  filter: none;
 }
 
 .footer-desc {
