@@ -172,7 +172,6 @@ export default function LandingPage() {
 
               {/* Right Side: Vibrant Mesh & Glass UI */}
               <motion.div className="split-right" variants={itemImageReveal}>
-                <img src="/collage.webp" alt="Hero collage" className="hero-image" />
                 {/* Decorative Topographic Lines (optional, hidden on mobile) */}
                 <div className="decorative-border-lines right-lines mobile-hidden">
                   <svg viewBox="0 0 100 1000" preserveAspectRatio="none" className="wavy-line light-stroke l1">
