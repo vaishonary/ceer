@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Play, CheckCircle, BarChart3, Users, ArrowRight, Mail, Phone, MapPin, Twitter, Linkedin, Github } from 'lucide-react';
 
 export default function LandingPage() {
   const [loading, setLoading] = useState(true);
   const smoothEase = [0.16, 1, 0.3, 1];
+  const navigate = useNavigate();
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -125,11 +127,18 @@ export default function LandingPage() {
                 </div>
               </div>
               <div className="nav-links">
-                <a href="#">Home</a>
-                <a href="#">Platform</a>
-                <a href="#">Educators</a>
-                <a href="#">About</a>
-              </div>
+  <a href="#">Home</a>
+  <a href="#">Platform</a>
+  <a href="#">Educators</a>
+  <a href="#">About</a>
+
+  <button
+    className="faculty-nav-btn"
+    onClick={() => navigate("/Faculty")}
+  >
+    Faculty Portal
+  </button>
+</div>
               <div className="nav-action">
                 <button className="btn-nav-login">Sign in</button>
                 <button className="btn-nav-signup">
