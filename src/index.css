@@ -15,6 +15,7 @@
   --brand-orange: #f97316;
   --brand-green: #16a34a;
   --brand-red: #ef4444;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
 * {

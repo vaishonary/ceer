@@ -1,0 +1,184 @@
+[
+    {
+        "name": "Dr. B. Suresh Ram",
+        "designation": "Professor & HOD",
+        "department": "CEER",
+        "email": "b.sureshram@cmrcet.ac.in",
+        "phone": "9299350052"
+    },
+    {
+        "name": "Dr. V. Mahesh",
+        "designation": "Professor",
+        "department": "CEER",
+        "email": "v.mahesh@cmrcet.ac.in",
+        "phone": "7799330867"
+    },
+    {
+        "name": "Mrs. B. Sirisha",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "b.sirisha@cmrcet.ac.in",
+        "phone": "7893617067"
+    },
+    {
+        "name": "Mrs. M. Naga Lakshmi",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "m.nagalakshmi@cmrcet.ac.in",
+        "phone": "9177567646"
+    },
+    {
+        "name": "Mrs. B. Sri Latha",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "b.srilatha@cmrcet.ac.in",
+        "phone": "9000209122"
+    },
+    {
+        "name": "Mrs. N. Alekhya",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "n.alekhya@cmrcet.ac.in",
+        "phone": "9966835377"
+    },
+    {
+        "name": "Mrs. D. Sushma",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "d.sushma@cmrcet.ac.in",
+        "phone": "9493919372"
+    },
+    {
+        "name": "Mr. D. Nagesh",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "d.nagesh@cmrcet.ac.in",
+        "phone": "9848179362"
+    },
+    {
+        "name": "Mrs. M. Harika",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "m.harika@cmrcet.ac.in",
+        "phone": "7995304858"
+    },
+    {
+        "name": "Mrs. K. Bhargavi",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "k.bhargavi@cmrcet.ac.in",
+        "phone": "9949790343"
+    },
+    {
+        "name": "Mrs. P. Kalyani",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "p.kalyani@cmrcet.ac.in",
+        "phone": "9492945829"
+    },
+    {
+        "name": "Mrs. D. Swetha",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "d.swetha@cmrcet.ac.in",
+        "phone": "9959820743"
+    },
+    {
+        "name": "Mrs. G. Hima Bindu",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "g.himabindu@cmrcet.ac.in",
+        "phone": "8374906125"
+    },
+    {
+        "name": "Mr. K. Sai Kumar",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "k.saikumar@cmrcet.ac.in",
+        "phone": "7981218151"
+    },
+    {
+        "name": "Mrs. P. Ranjitha",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "p.ranjitha@cmrcet.ac.in",
+        "phone": "9908420227"
+    },
+    {
+        "name": "Mr. P. Rajesh",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "p.rajesh@cmrcet.ac.in",
+        "phone": "9966275787"
+    },
+    {
+        "name": "Mrs. V. Rajeshwari",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "v.rajeswari@cmrcet.ac.in",
+        "phone": "9704741746"
+    },
+    {
+        "name": "Mrs. B. Keerthana",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "b.keerthana@cmrcet.ac.in",
+        "phone": "6304693684"
+    },
+    {
+        "name": "Mrs. T. Bhargavi",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "t.bhargavi@cmrcet.ac.in",
+        "phone": "8309859474"
+    },
+    {
+        "name": "Mr. K. Ravi Kiran",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "k.ravikiran@cmrcet.ac.in",
+        "phone": "9701227088"
+    },
+    {
+        "name": "Mrs. K. Sindhu",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "k.sindhu@cmrcet.ac.in",
+        "phone": "9985114470"
+    },
+    {
+        "name": "Mrs. G. Lavanya",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "g.lavanya@cmrcet.ac.in",
+        "phone": "9703643634"
+    },
+    {
+        "name": "Mrs. S. Meghana",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "s.meghana@cmrcet.ac.in",
+        "phone": "8919551604"
+    },
+    {
+        "name": "Mrs. P. Madhavi",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "p.madhavi@cmrcet.ac.in",
+        "phone": "9505229297"
+    },
+    {
+        "name": "Mr. V. Sandeep",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "v.sandeep@cmrcet.ac.in",
+        "phone": "9030945189"
+    },
+    {
+        "name": "Mrs. G. Swathi",
+        "designation": "Assistant Professor",
+        "department": "CEER",
+        "email": "g.swathi@cmrcet.ac.in",
+        "phone": "9948761909"
+    }
+]

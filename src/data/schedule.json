@@ -1,0 +1,65 @@
+[
+    {
+        "facultyEmail": "b.sureshram@cmrcet.ac.in",
+        "day": "monday",
+        "subject": "Engineering Exploration & Practice",
+        "startTime": "09:00 AM",
+        "endTime": "12:00 PM",
+        "section": "CSE-A",
+        "room": "CEER Lab 1"
+    },
+    {
+        "facultyEmail": "b.sureshram@cmrcet.ac.in",
+        "day": "wednesday",
+        "subject": "Introduction to Social Innovation",
+        "startTime": "01:30 PM",
+        "endTime": "04:30 PM",
+        "section": "ECE-A",
+        "room": "Innovation Lab"
+    },
+    {
+        "facultyEmail": "b.sureshram@cmrcet.ac.in",
+        "day": "friday",
+        "subject": "Social Innovation in Practice",
+        "startTime": "09:00 AM",
+        "endTime": "11:30 AM",
+        "section": "AIML-A",
+        "room": "CEER Lab 2"
+    },
+    {
+        "facultyEmail": "v.mahesh@cmrcet.ac.in",
+        "day": "tuesday",
+        "subject": "Engineering Exploration & Practice",
+        "startTime": "09:00 AM",
+        "endTime": "12:00 PM",
+        "section": "CSD-A",
+        "room": "CEER Lab 1"
+    },
+    {
+        "facultyEmail": "v.mahesh@cmrcet.ac.in",
+        "day": "thursday",
+        "subject": "Social Innovation in Practice",
+        "startTime": "01:30 PM",
+        "endTime": "04:30 PM",
+        "section": "CSM-A",
+        "room": "Innovation Lab"
+    },
+    {
+        "facultyEmail": "b.sirisha@cmrcet.ac.in",
+        "day": "monday",
+        "subject": "Introduction to Social Innovation",
+        "startTime": "01:30 PM",
+        "endTime": "04:30 PM",
+        "section": "IT-A",
+        "room": "Room 305"
+    },
+    {
+        "facultyEmail": "b.sirisha@cmrcet.ac.in",
+        "day": "thursday",
+        "subject": "Engineering Exploration & Practice",
+        "startTime": "09:00 AM",
+        "endTime": "12:00 PM",
+        "section": "CSE-B",
+        "room": "CEER Lab 2"
+    }
+]

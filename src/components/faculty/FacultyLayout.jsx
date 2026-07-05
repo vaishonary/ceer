@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import "./faculty.css";
 
 import FacultyHeader from "./FacultyHeader";
@@ -7,15 +7,20 @@ import FacultyFooter from "./FacultyFooter";
 import FacultyDashboard from "./FacultyDashboard";
 
 export default function FacultyLayout() {
+  const [activeSection, setActiveSection] = useState("dashboard");
+
   return (
     <div className="faculty-layout">
       <FacultyHeader />
 
       <div className="faculty-body">
-        <FacultySidebar />
+        <FacultySidebar
+          activeSection={activeSection}
+          setActiveSection={setActiveSection}
+        />
 
         <main className="faculty-main">
-          <FacultyDashboard />
+          <FacultyDashboard activeSection={activeSection} />
         </main>
       </div>
 
